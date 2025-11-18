@@ -1,0 +1,17 @@
+<main>
+    <h3 class="text-center p-3">Inicie Sesión</h3>
+
+    <div class="p-2">
+        <form #formIniciarsesion="ngForm" (ngSubmit)="iniciarSesion()" class="mx-auto w-50">
+            <label>Email: </label>
+            <input type="text" class="form-control" name="cajaemail" #cajaemail="ngModel" [(ngModel)]="userLoged.email">
+            <label>Password: </label>
+            <input type="text" class="form-control" name="cajapass" #cajapass="ngModel"
+                [(ngModel)]="userLoged.password">
+            <div class="d-grid p-1">
+                <input type="submit" value="Iniciar Sesión" class="btn btn-outline-primary">
+            </div>
+        </form>
+    </div>
+
+</main>

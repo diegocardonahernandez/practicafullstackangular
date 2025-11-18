@@ -1,0 +1,23 @@
+<main>
+    <h3 class="text-center p-4">Aquí podrás Visualizar Tus compras</h3>
+
+    <table class="table table-bordered table-secondary w-50 mx-auto">
+        <thead>
+            <tr>
+                <th>ID CUBO</th>
+                <th>ID PEDIDO</th>
+                <th>FECHA PEDIDO</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for(compra of compras; track compra){
+                <tr>
+                    <td>{{compra.idCubo}}</td>
+                    <td>{{compra.idPedido}}</td>
+                    <td>{{compra.fechaPedido}}</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</main>

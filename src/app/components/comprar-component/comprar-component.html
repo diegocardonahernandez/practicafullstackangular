@@ -1,0 +1,12 @@
+<main>
+    <h4 class="text-center p-3">Aquí Podrás Comprar un Producto</h4>
+
+    <form #formComprar="ngForm" (ngSubmit)="comprar()" class="w-25 mx-auto">
+        <label>Indique el ID del cubo a comprar: </label>
+        <input type="number" class="form-control" name="cajaid" #cajaid="ngModel" [(ngModel)]="idcomprar">
+        <div class="d-grid p-1">
+            <input type="submit" value="Comprar" class="btn btn-outline-dark">
+        </div>
+    </form>
+
+</main>

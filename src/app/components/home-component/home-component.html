@@ -1,0 +1,43 @@
+<main>
+
+    <h2 class="text-center text-primary p-3">Bienvenido a Cubos en Angular</h2>
+
+    <div class="p-2">
+
+        @if(cubos.length == 0){
+        <h5 class="p-3 text-center">Cargando Información...</h5>
+        }@else{
+        <table class="table table-bordered table-primary w-50 mx-auto">
+            <thead>
+                <tr>
+                    <th>ID CUBO</th>
+                    <th>NOMBRE</th>
+                    <th>MODELO</th>
+                    <th>MARCA</th>
+                    <th>COLOR</th>
+                    <th>FOTO</th>
+                    <th>PRECIO</th>
+                    <th>VALORACION</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for(cubo of cubos; track cubo){
+                <tr>
+                    <td>{{cubo.idCubo}}</td>
+                    <td>{{cubo.nombre}}</td>
+                    <td>{{cubo.modelo}}</td>
+                    <td>{{cubo.marca}}</td>
+                    <td>{{cubo.color}}</td>
+                    <td><img src="{{cubo.imagen}}" width="80%"></td>
+                    <td>{{cubo.precio}}</td>
+                    <td>{{cubo.valoracion}}</td>
+                </tr>
+                }
+            </tbody>
+        </table>
+        }
+
+
+    </div>
+
+</main>

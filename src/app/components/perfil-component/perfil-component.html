@@ -1,0 +1,12 @@
+<main>
+    @if(userRecieved){
+    <h3 class="text-center p-3 text-primary">Bienvenido a Tu Perfil {{currentuser.nombre}}</h3>
+    <div class="card mx-auto" style="width: 18rem;">
+        <div class="card-body">
+            <h5 class="card-title">{{currentuser.nombre}}</h5>
+            <p class="card-text"><strong>Tu ID: </strong> {{currentuser.idUsuario}}</p>
+            <p class="card-text"><strong>Tú Email: </strong> {{currentuser.email}}</p>
+        </div>
+    </div>
+    }
+</main>
